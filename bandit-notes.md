@@ -41,4 +41,15 @@ If a file is literally named `-`, you cannot  just type `cat-` because  the term
 
 To read it, you must specify  it's path using `./`
 
+# Bandit 2-3
 
+**Task**
+Read the contents of the file  with spaces  in the home directory 
+
+**Commands used**
+
+`ls`, `cat` "space in this filename" OR  `cat spaces\ in\ this\ filename `.
+
+In Lunix, a space is a separator between commands and arguments.If a filename has spaces, the terminal will think it's two different files.
+
+To read a file with spaces, you must warp the filename double quotes ("....") or escape each space with backslas.
