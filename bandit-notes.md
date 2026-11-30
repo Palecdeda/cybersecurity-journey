@@ -39,6 +39,6 @@ The dash(`-`) is a special character in the Linux.It usually means " standard "i
 
 If a file is literally named `-`, you cannot  just type `cat-` because  the terminal will wait for your input.
 
-To read it, you must specify  it`s path using `./`
+To read it, you must specify  it's path using `./`
 
 
