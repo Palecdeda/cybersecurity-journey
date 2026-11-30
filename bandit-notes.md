@@ -19,6 +19,7 @@ Read the contents of the "readme" file in the home directory to find  the passwo
 **What i learned:**
 
 `ls`-(_list_)- lists the files and  directories in the current folder
+
 `cat` -(_concatenate_) - Reads and outputs the contents of a file to the terminal.
 
 password: 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
