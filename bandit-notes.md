@@ -23,3 +23,17 @@ Read the contents of the "readme" file in the home directory to find  the passwo
 `cat` -(_concatenate_) - Reads and outputs the contents of a file to the terminal.
 
 password: 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
+
+# Bandit 1-2
+
+**Task**
+Read the contents of a file named `-` (dash)  in the home directory.
+
+**Commands used**
+
+`ls` `cat./-`
+
+**What i learned**
+
+The dash(`-`) is a special character in the Linux.It usually means " standard "input/output".
+If a file is literally named `-`, you cannot  just type `cat-`
