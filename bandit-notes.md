@@ -1,9 +1,24 @@
 # **Bandit 0** 
 
-command: ssh bandit0@bandit.labs.overthewire.org -p 2220
+command: `ssh bandit0@bandit.labs.overthewire.org -p 2220`
 
 ssh(Secure Shell) is used to securely access remote machines. i learned that i need  the host adress, the username and the port number.
 
 password: bandit0
 
 # **Bandit 0-1**
+
+**Task**
+
+Read the contents of the "readme" file in the home directory to find  the password for the next level.
+
+**Commands used**
+
+`ls`, `cat`
+
+**What i learned:**
+
+`ls`-(_list_)- lists the files and  directories in the current folder
+`cat` -(_concatenate_) - Reads and outputs the contents of a file to the terminal.
+
+password: 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
