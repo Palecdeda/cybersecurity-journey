@@ -1,4 +1,4 @@
-#Bandit 0 
+# **Bandit 0** 
 
 command: ssh bandit0@bandit.labs.overthewire.org -p 2220
 
@@ -6,4 +6,4 @@ ssh(Secure Shell) is used to securely access remote machines. i learned that i n
 
 password: bandit0
 
-#Bandit 0-1
+# **Bandit 0-1**
