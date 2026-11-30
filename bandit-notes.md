@@ -36,4 +36,9 @@ Read the contents of a file named `-` (dash)  in the home directory.
 **What i learned**
 
 The dash(`-`) is a special character in the Linux.It usually means " standard "input/output".
-If a file is literally named `-`, you cannot  just type `cat-`
+
+If a file is literally named `-`, you cannot  just type `cat-` because  the terminal will wait for your input.
+
+To read it, you must specify  it`s path using `./`
+
+
