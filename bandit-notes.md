@@ -52,4 +52,4 @@ Read the contents of the file  with spaces  in the home directory
 
 In Lunix, a space is a separator between commands and arguments.If a filename has spaces, the terminal will think it's two different files.
 
-To read a file with spaces, you must warp the filename double quotes ("....") or escape each space with backslas.
+To read a file with spaces, you must warp the filename double quotes ("....") or escape each space with backslash(`\ `).
