@@ -88,4 +88,4 @@ The `file` command is used to determine the type of a file (text, image, binary,
 
 The `*` (wildcard) is used to match multiple files. `./*` means "apply the command to all files in the current directory".
 
--`file07` is a human-readable ASCII text file, which contains the password.
+`-file07` is a human-readable ASCII text file, which contains the password.
