@@ -22,7 +22,6 @@ Read the contents of the "readme" file in the home directory to find  the passwo
 
 `cat` -(_concatenate_) - Reads and outputs the contents of a file to the terminal.
 
-password: 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
 
 # Bandit 1-2
 
@@ -71,4 +70,22 @@ To see hidden files, you need to use the `-a` (all) or `la` (long, all) flag wit
 
 The `-1` flag shows more details (permissions, owner, size).
 
-`cd` (change directory) is used to move into a folder 
+`cd` (change directory) is used to move into a folder.
+
+# Bandit 4-5
+
+**Task**
+find the password for the next level in one of the filed in the `inhere` directory.  The password is human-readable.
+
+**Commands used**
+
+`cd inhere`, `ls -ls`, `file ./*`, `cat ./-file07`
+
+
+**what i learned**
+
+The `file` command is used to determine the type of a file (text, image, binary, etc.). it doesn't rely on the file extension.
+
+The `*` (wildcard) is used to match multiple files. `./*` means "apply the command to all files in the current directory".
+
+-'file07' is a human-readable ASCII text file, which contains the password.
