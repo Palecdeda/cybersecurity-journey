@@ -69,6 +69,21 @@ The password for the next level is stored in the file `data.txt` and is the only
 - The `uniq` command filters out repeated lines. The `-u` flag (unique) tells it to show ONLY the lines that appear exactly once.
   
 - The pipe symbol `|` (pipeline) takes the output of the command on the left (`sort`) and uses it as the input for the command on the right (`uniq`).
+
+- ## Bandit 9-10
+
+**Task** 
+The password for the next level is stored in the file `data.txt` in one of the few human-readable strings, preceded by several `=` characters.
+
+
+**Commands used** 
+`strings data.txt | grep "==="`
+
+**What I learned**
+- The `strings` command is used to extract human-readable text from binary files. It ignores all the unreadable "garbage" (binary data).
+  
+- We pipe (`|`) the output of `strings` into `grep` to filter only the lines that contain `===`.
+  
   
  
   
