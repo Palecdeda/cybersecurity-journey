@@ -56,7 +56,8 @@ To read a file with spaces, you must wrap the filename double quotes ("....") or
 
 # Bandit 3-4
 
-**Task*
+**Task**
+
 Find the password for the next level in the hidden file in the `inhere` directory.
 
 
